@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-25T20:18:00Z",
+  "plugins": [
+    {
+      "id": "steam",
+      "name": "Steam",
+      "version": "0.1.0",
+      "author": "Runecall / Nerhz",
+      "verified": true,
+      "description": "Browse and launch installed Steam games from your local Steam library.",
+      "homepage": "https://github.com/nerhZ/Runecall-Steam",
+      "icon_url": "https://raw.githubusercontent.com/nerhZ/Runecall-Steam/main/assets/steam.svg",
+      "default_keyword": "st",
+      "default_hotkey": null,
+      "permissions": {
+        "network": [
+          "store.steampowered.com"
+        ],
+        "fs_read": [
+          "$STEAM_DIR",
+          "$STEAM_LIBRARIES"
+        ],
+        "registry_read": [
+          "HKCU\\Software\\Valve\\Steam"
+        ],
+        "oauth": [],
+        "clipboard": true,
+        "open_uri": [
+          "steam",
+          "https",
+          "file"
+        ]
+      },
+      "artifacts": {
+        "windows-x86_64": {
+          "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.0/runecall-steam-windows-x86_64.zip",
+          "sha256": "be4acb3bd78cbcbbd3253b35feb8febb09641731bcde9c4496d5868f82b815d3",
+          "size_bytes": 385734
+        }
+      }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "version": "0.1.0",
+      "author": "Runecall / Nerhz",
+      "verified": true,
+      "description": "Search, browse, and control Spotify and Spotifast (Soloist) playback from Runecall.",
+      "homepage": "https://github.com/nerhZ/Runecall-Spotify",
+      "icon_url": "https://raw.githubusercontent.com/nerhZ/Runecall-Spotify/main/assets/spotify.svg",
+      "default_keyword": "sp",
+      "default_hotkey": "Alt+S",
+      "permissions": {
+        "network": [
+          "api.spotify.com",
+          "accounts.spotify.com",
+          "i.scdn.co",
+          "*.scdn.co",
+          "*.spotifycdn.com"
+        ],
+        "fs_read": [],
+        "registry_read": [],
+        "oauth": [
+          "spotify"
+        ],
+        "clipboard": true,
+        "open_uri": [
+          "spotify",
+          "https"
+        ]
+      },
+      "artifacts": {
+        "windows-x86_64": {
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.1.0/runecall-spotify-windows-x86_64.zip",
+          "sha256": "c2b99f6be5e3a61210692123eb48a737667f138269cac9807dc0b9465b1f53a7",
+          "size_bytes": 737070
+        }
+      }
+    }
+  ]
+}
