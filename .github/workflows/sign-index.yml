@@ -1,0 +1,52 @@
+name: Sign index.json
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "index.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sign:
+    name: Sign and commit index.json.minisig
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install minisign
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends minisign
+
+      - name: Sign and verify index.json
+        env:
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${MINISIGN_SECRET_KEY}" ]]; then
+            echo "::error::Missing MINISIGN_SECRET_KEY repository secret"
+            exit 1
+          fi
+          TMP_KEY="$(mktemp)"
+          trap 'rm -f "${TMP_KEY}"' EXIT
+          printf '%s' "${MINISIGN_SECRET_KEY}" | base64 -d > "${TMP_KEY}"
+          chmod 600 "${TMP_KEY}"
+          minisign -S -s "${TMP_KEY}" -m index.json
+          minisign -V -p minisign.pub -m index.json
+
+      - name: Commit signature if changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- index.json.minisig; then
+            echo "index.json.minisig unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json.minisig
+          git commit -m "chore: sign index.json [skip ci]"
+          git push origin main
