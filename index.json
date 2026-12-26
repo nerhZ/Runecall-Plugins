@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:18:00Z",
+  "updated_at": "2026-12-26T01:08:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -43,7 +43,7 @@
     {
       "id": "spotify",
       "name": "Spotify",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": "Runecall / Nerhz",
       "verified": true,
       "description": "Search, browse, and control Spotify and Spotifast (Soloist) playback from Runecall.",
@@ -72,9 +72,9 @@
       },
       "artifacts": {
         "windows-x86_64": {
-          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.1.0/runecall-spotify-windows-x86_64.zip",
-          "sha256": "c2b99f6be5e3a61210692123eb48a737667f138269cac9807dc0b9465b1f53a7",
-          "size_bytes": 737070
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.2.0/runecall-spotify-windows-x86_64.zip",
+          "sha256": "cb217bae5c7ff275b7703ce84820ac5f8d2dd59249ff5cc05ab604be498cb081",
+          "size_bytes": 754035
         }
       }
     }
