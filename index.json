@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:08:00Z",
+  "updated_at": "2026-12-26T01:25:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -35,8 +35,23 @@
       "artifacts": {
         "windows-x86_64": {
           "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.0/runecall-steam-windows-x86_64.zip",
-          "sha256": "be4acb3bd78cbcbbd3253b35feb8febb09641731bcde9c4496d5868f82b815d3",
-          "size_bytes": 385734
+          "sha256": "1e258637899a6e5a469ffa79e1e663ee571a3f62b8a6390ea83714f98e8076ca",
+          "size_bytes": 387051
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.0/runecall-steam-windows-aarch64.zip",
+          "sha256": "7d1e11a7eb07a64966c7dcca96f9d0650056d1e5c5bd893594bcdd8ad1c7bd19",
+          "size_bytes": 365483
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.0/runecall-steam-linux-x86_64.zip",
+          "sha256": "be0e79a953311b09665c50b9fa800d5ad17307731728146358e2b7736b5315af",
+          "size_bytes": 524303
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.0/runecall-steam-linux-aarch64.zip",
+          "sha256": "9a2b6b963b127ebc670ed8f9cac30e6d39f7f355109315eb70daa0f73362ff3d",
+          "size_bytes": 502084
         }
       }
     },
@@ -73,8 +88,23 @@
       "artifacts": {
         "windows-x86_64": {
           "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.2.0/runecall-spotify-windows-x86_64.zip",
-          "sha256": "cb217bae5c7ff275b7703ce84820ac5f8d2dd59249ff5cc05ab604be498cb081",
-          "size_bytes": 754035
+          "sha256": "9df34efa8e96a7154e7d38632b5bc95a1143fb59d1648d000fee26240179f391",
+          "size_bytes": 758186
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.2.0/runecall-spotify-windows-aarch64.zip",
+          "sha256": "3b1c999e673a4979f0cfdd46deed6042bef448b5f2ca6bdafab8db0177e59446",
+          "size_bytes": 712195
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.2.0/runecall-spotify-linux-x86_64.zip",
+          "sha256": "80b5f1bb622ac0f399dfa01a2041d497bdca622d794a9585e0b111ab63ab27bf",
+          "size_bytes": 880794
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.2.0/runecall-spotify-linux-aarch64.zip",
+          "sha256": "eac2b6707f243b689134b9ca24e74aa3d092d86d3c1d06c07a39a3b6c292a584",
+          "size_bytes": 837789
         }
       }
     }
