@@ -10,9 +10,9 @@ The official community plugin registry and developer guide for **[Runecall](http
 
 Runecall downloads each plugin directly from its pinned GitHub Release `.zip`, verifies the SHA-256 hash against [`index.json`](./index.json), safely extracts it, and loads it immediately.
 
-## Building Your Own Plugin
+## Building Your Own Plugin <a href="https://github.com/nerhZ/Runecall-Plugin-Template/generate"><img src=".github/assets/use-the-template.svg" alt="Use the template" align="absbottom"></a>
 
-**Fastest start:** Use the **[Runecall Plugin Template](https://github.com/nerhZ/Runecall-Plugin-Template)** [![Use this template](.github/assets/use-this-template.svg)](https://github.com/nerhZ/Runecall-Plugin-Template/generate) repository to get a working Rust plugin pre-wired with the 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`).
+**Fastest start:** Use the **[Runecall Plugin Template](https://github.com/nerhZ/Runecall-Plugin-Template)** repository to get a working Rust plugin pre-wired with the 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`).
 
 Read **[`BUILDING_PLUGINS.md`](./BUILDING_PLUGINS.md)** for the complete, self-contained guide designed for both human developers and AI coding agents. It covers:
 
