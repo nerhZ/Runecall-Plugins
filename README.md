@@ -12,7 +12,7 @@ Runecall downloads each plugin directly from its pinned GitHub Release `.zip`, v
 
 ## Building Your Own Plugin
 
-**Fastest start:** Use the **[Runecall Plugin Template](https://github.com/nerhZ/Runecall-Plugin-Template)** [![Use this template](https://raw.githubusercontent.com/nerhZ/Runecall-Plugin-Template/main/.github/assets/use-this-template.svg)](https://github.com/nerhZ/Runecall-Plugin-Template/generate) repository to get a working Rust plugin pre-wired with the 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`).
+**Fastest start:** Use the **[Runecall Plugin Template](https://github.com/nerhZ/Runecall-Plugin-Template)** [![Use this template](.github/assets/use-this-template.svg)](https://github.com/nerhZ/Runecall-Plugin-Template/generate) repository to get a working Rust plugin pre-wired with the 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`).
 
 Read **[`BUILDING_PLUGINS.md`](./BUILDING_PLUGINS.md)** for the complete, self-contained guide designed for both human developers and AI coding agents. It covers:
 
