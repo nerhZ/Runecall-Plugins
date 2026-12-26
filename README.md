@@ -1,6 +1,6 @@
 # Runecall Plugins
 
-The official community plugin registry and developer guide for **[Runecall](https://github.com/nerhZ/rune-command)**.
+The official community plugin registry and developer guide for **[Runecall](https://github.com/nerhZ/Runecall)**.
 
 ## Installing Plugins
 
@@ -11,6 +11,8 @@ The official community plugin registry and developer guide for **[Runecall](http
 Runecall downloads each plugin directly from its pinned GitHub Release `.zip`, verifies the SHA-256 hash against [`index.json`](./index.json), safely extracts it, and loads it immediately.
 
 ## Building Your Own Plugin
+
+**Fastest start:** Use the **[Runecall Plugin Template](https://github.com/nerhZ/Runecall-Plugin-Template)** repository (click **Use this template** on GitHub) to get a working Rust plugin pre-wired with the 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`).
 
 Read **[`BUILDING_PLUGINS.md`](./BUILDING_PLUGINS.md)** for the complete, self-contained guide designed for both human developers and AI coding agents. It covers:
 

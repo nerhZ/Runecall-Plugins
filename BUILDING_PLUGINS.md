@@ -2,6 +2,8 @@
 
 A self-contained reference for building, testing, and publishing **Runecall** plugins. Written so both human developers and AI coding agents can create working plugins from scratch without reading the Runecall host codebase.
 
+> **Quick Start:** Want a ready-to-clone starter with a 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`)? Use **[Runecall-Plugin-Template](https://github.com/nerhZ/Runecall-Plugin-Template)**.
+
 ---
 
 ## 1. Architecture
@@ -37,7 +39,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-runecall-plugin-sdk = { git = "https://github.com/nerhZ/rune-command", branch = "main" }
+runecall-plugin-sdk = { git = "https://github.com/nerhZ/Runecall.git", tag = "v0.14.0" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ```
