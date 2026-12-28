@@ -35,22 +35,22 @@
       "artifacts": {
         "windows-x86_64": {
           "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.1/runecall-steam-windows-x86_64.zip",
-          "sha256": "6c04fcbe17d4e7e3b59d395b06ea79449e0b89161b39ac69d347baa065269655",
-          "size_bytes": 417847
+          "sha256": "eca95986300a74e99fb3602c34779b4e93da9286891d37e3cfe9626ee02986c8",
+          "size_bytes": 417848
         },
         "windows-aarch64": {
           "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.1/runecall-steam-windows-aarch64.zip",
-          "sha256": "d1bbb33d7e39657ccaddc188e5e2a1f31821d4d55a7505ba487ec0cb286f742d",
-          "size_bytes": 392562
+          "sha256": "882baefd1f3a188e1a1baa5b5affb5406bb815a6bf2277a8174f12beb023bbbe",
+          "size_bytes": 392561
         },
         "linux-x86_64": {
           "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.1/runecall-steam-linux-x86_64.zip",
-          "sha256": "4c065cc7dc812c79d2450f5ade94b5ca81367f433c46db08156e1a4a54369c78",
+          "sha256": "94a09c5666418f2ac4241cd3db869e0d86b999f55fb01a5485cc5456d8a3d45c",
           "size_bytes": 556252
         },
         "linux-aarch64": {
           "url": "https://github.com/nerhZ/Runecall-Steam/releases/download/v0.1.1/runecall-steam-linux-aarch64.zip",
-          "sha256": "7bd2400a2a1aa736b6c8e7fbb6f1ad363190fad18d9f1d156d9c0d7105d99844",
+          "sha256": "0b94077df17771b01aa6af4e94c32cbac7bb094e7bec44f6ab4364d4bf269106",
           "size_bytes": 530907
         }
       }
