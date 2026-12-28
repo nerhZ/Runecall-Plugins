@@ -107,6 +107,56 @@
           "size_bytes": 859931
         }
       }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "version": "0.1.0",
+      "author": "Runecall / Nerhz",
+      "verified": true,
+      "description": "Search and open notes in your Obsidian vault.",
+      "homepage": "https://github.com/nerhZ/Runecall-Obsidian",
+      "icon_url": "https://raw.githubusercontent.com/nerhZ/Runecall-Obsidian/main/assets/icon.svg",
+      "default_keyword": "obs",
+      "default_hotkey": null,
+      "permissions": {
+        "network": [],
+        "fs_read": [
+          "$APPDATA/Obsidian/obsidian.json",
+          "$HOME/.config/obsidian/obsidian.json",
+          "$HOME/Library/Application Support/obsidian/obsidian.json",
+          "$OBSIDIAN_VAULTS",
+          "$PREF_VAULT_PATH"
+        ],
+        "registry_read": [],
+        "oauth": [],
+        "clipboard": false,
+        "open_uri": [
+          "obsidian"
+        ]
+      },
+      "artifacts": {
+        "windows-x86_64": {
+          "url": "https://github.com/nerhZ/Runecall-Obsidian/releases/download/v0.1.0/runecall-obsidian-windows-x86_64.zip",
+          "sha256": "bfb2bba89a9b0accb2a7b36bda4e16557e926c3c9c405216f1f35d60cb908db7",
+          "size_bytes": 337280
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/nerhZ/Runecall-Obsidian/releases/download/v0.1.0/runecall-obsidian-windows-aarch64.zip",
+          "sha256": "3daa053de80556930ef0411dcf770bec1335f1ffc77be1fa1d4f110c24c20bf0",
+          "size_bytes": 320428
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/nerhZ/Runecall-Obsidian/releases/download/v0.1.0/runecall-obsidian-linux-x86_64.zip",
+          "sha256": "72cad2d83b47bbfd87552a99e6836bef9229dbeae2b2878ca584cdb36c420bda",
+          "size_bytes": 478828
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/nerhZ/Runecall-Obsidian/releases/download/v0.1.0/runecall-obsidian-linux-aarch64.zip",
+          "sha256": "47792664a781cbd32f06488ad432dfab2b044bb523b9ab4c70cd15ea9889eb07",
+          "size_bytes": 456609
+        }
+      }
     }
   ]
 }
