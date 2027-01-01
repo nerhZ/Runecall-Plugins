@@ -58,7 +58,7 @@
     {
       "id": "spotify",
       "name": "Spotify",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "author": "Runecall / Nerhz",
       "verified": true,
       "description": "Search, browse, and control Spotify and Spotifast (Soloist) playback from Runecall.",
@@ -87,24 +87,24 @@
       },
       "artifacts": {
         "windows-x86_64": {
-          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.0/runecall-spotify-windows-x86_64.zip",
-          "sha256": "c4bc63c8a1101b53ca30debdaf9b677cf29c49baf900b6f942eebbfefa5dd287",
-          "size_bytes": 804619
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.1/runecall-spotify-windows-x86_64.zip",
+          "sha256": "3e4583f25ba3536a706ce35b2cae6b20232d6a3dc31528e912907b532e5b7830",
+          "size_bytes": 807585
         },
         "windows-aarch64": {
-          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.0/runecall-spotify-windows-aarch64.zip",
-          "sha256": "05d99a13114aec6e9b5fe0193f5b43d157062291016c104b52f1525799cb6821",
-          "size_bytes": 756101
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.1/runecall-spotify-windows-aarch64.zip",
+          "sha256": "20224168900f703f763c4f9e41c9b54b14bcc89a2576720fa9ac23600ccd823f",
+          "size_bytes": 759237
         },
         "linux-x86_64": {
-          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.0/runecall-spotify-linux-x86_64.zip",
-          "sha256": "6fcb2179f35152bd03bcf7ecbcea76787fc4df33051256600f6592571da12229",
-          "size_bytes": 930122
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.1/runecall-spotify-linux-x86_64.zip",
+          "sha256": "c323fea62390e65489504ba8a76e2aaca848c5e8ed917c07c4c63a2ddd76b6da",
+          "size_bytes": 932033
         },
         "linux-aarch64": {
-          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.0/runecall-spotify-linux-aarch64.zip",
-          "sha256": "50ae6ef79d7aa6c1f0c87a0964ad87e751915937099c85c128c8a05601a691f0",
-          "size_bytes": 881833
+          "url": "https://github.com/nerhZ/Runecall-Spotify/releases/download/v0.4.1/runecall-spotify-linux-aarch64.zip",
+          "sha256": "bce80f6a2338fbad5cc274d5188b7faea7c9235389d7aab428b40014d087f7ca",
+          "size_bytes": 884193
         }
       }
     },
